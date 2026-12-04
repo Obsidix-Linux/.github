@@ -40,16 +40,6 @@ Rather than simply repackaging an existing desktop experience, Obsidix is being 
 - **Transparency** — Open development, clear decisions, and no unnecessary complexity.
 - **Independence** — Building toward an operating system with its own ecosystem.
 
-## Components
-
-| Component | Description |
-|:--|:--|
-| Obsidix Desktop | The primary desktop experience |
-| Obsidix Installer | A dedicated graphical system installer |
-| Obsidix Login | A custom login and session manager |
-| Obsidix Connect | Companion application for device integration |
-| NexBoot | UEFI bootloader project |
-| System Tools | Essential utilities and system management |
 
 ## Development
 
